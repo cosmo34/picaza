@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 96,
+  "build": 97,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "1fba9c8512dd0262b14eec9d88ea1a8025394c4bfe9066a67d847778c1da1941",
-  "notes": "Sync Suivi iCloud corrigée : dossier NUMERS/Suivi + fusion multi-Mac (plus d’écrasement)."
+  "sha256": "26fa5d71a1b0cfeb65d44ba78d1855c5931bcf6b97c111d81404a6bb57b540fd",
+  "notes": "Insertion de ligne tableur instantanée (plus de rescan photos à chaque clic droit)."
 }
