@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 84,
+  "build": 91,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "425807294b387e3fe84aa9c6cc88a0d7e6d996686b0023d7148c660eb0b2b130",
-  "notes": "Suivi des mails envoyés (section Suivi), détail photos pleine/basse résolution, suppression du journal."
+  "sha256": "d95977b14f0a3551c194703aad627cdde1f80875dfadc878b0c67cab39ba088b",
+  "notes": "Suivi : une conversation par adresse, détection des réponses (Réception + Indésirables), originaux archivés et renvoi HD."
 }
