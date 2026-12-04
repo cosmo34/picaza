@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 93,
+  "build": 94,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "eb0bf0ef7727386c71c216a707145327135a0e4d1c544048857d72440554fd97",
-  "notes": "Trousseau officiel SecItem (Internet Password SMTP) + remplissage auto / mémorisation des mots de passe."
+  "sha256": "db93808d52e14a31f67aa25b5c1942cf7e189e4cd282773fca924aa14c6cb98f",
+  "notes": "Suivi : bouton HD unique + sync iCloud Drive (conversations, fichiers, suppressions) fluide."
 }
