@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 97,
+  "build": 98,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "26fa5d71a1b0cfeb65d44ba78d1855c5931bcf6b97c111d81404a6bb57b540fd",
-  "notes": "Insertion de ligne tableur instantanée (plus de rescan photos à chaque clic droit)."
+  "sha256": "7a6bb7158981fdb00915676d7e370a3ad601fbbbc18b3253faf986fa5b34af50",
+  "notes": "Insertion ligne tableur : cache dossiers photos, plus de freeze /Volumes."
 }
