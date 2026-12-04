@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 94,
+  "build": 95,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "db93808d52e14a31f67aa25b5c1942cf7e189e4cd282773fca924aa14c6cb98f",
-  "notes": "Suivi : bouton HD unique + sync iCloud Drive (conversations, fichiers, suppressions) fluide."
+  "sha256": "0800116f2acead7b2be54e1ddfcb23fdef8592ffb76bf22c83258bad4dabf741",
+  "notes": "Correctif crash au démarrage (dispatch_once / Mail JXA) + sync Suivi iCloud Drive."
 }
