@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 95,
+  "build": 96,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "0800116f2acead7b2be54e1ddfcb23fdef8592ffb76bf22c83258bad4dabf741",
-  "notes": "Correctif crash au démarrage (dispatch_once / Mail JXA) + sync Suivi iCloud Drive."
+  "sha256": "1fba9c8512dd0262b14eec9d88ea1a8025394c4bfe9066a67d847778c1da1941",
+  "notes": "Sync Suivi iCloud corrigée : dossier NUMERS/Suivi + fusion multi-Mac (plus d’écrasement)."
 }
