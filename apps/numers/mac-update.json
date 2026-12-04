@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "build": 92,
+  "build": 93,
   "url": "https://picaza.fr/apps/numers/NUMERS-mac.dmg",
-  "sha256": "87c7acf037889165f7b2b38250cf56c64ef899ca054f04a624c686f36e958331",
-  "notes": "Correction enregistrement mot de passe mail (Keychain -34018) : repli trousseau local."
+  "sha256": "eb0bf0ef7727386c71c216a707145327135a0e4d1c544048857d72440554fd97",
+  "notes": "Trousseau officiel SecItem (Internet Password SMTP) + remplissage auto / mémorisation des mots de passe."
 }
