@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "1.4.56",
+  "versionCode": 133,
+  "versionName": "1.4.57",
   "apkUrl": "https://picaza.fr/apps/viewzy/Viewzy-android.apk",
-  "notes": "Correction positions pointeur tutoriel Quick Share (étapes 4–6)."
+  "notes": "Pointeurs tutoriel QS recalibrés (étapes 4–6) selon captures de repère."
 }
